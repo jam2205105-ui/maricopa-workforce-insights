@@ -5,7 +5,7 @@
     "population": 4689558,
     "year": 2025
   },
-  "generatedAt": "2026-12-31T20:56:28.834362+00:00",
+  "generatedAt": "2027-01-01T21:20:37.897945+00:00",
   "industryMetrics": {
     "Construction": {
       "period": "2026-11",
@@ -5866,7 +5866,7 @@
   "schemaVersion": 1,
   "sources": {
     "bls_ces": {
-      "fetchedAt": "2026-12-31T20:56:28.834362+00:00",
+      "fetchedAt": "2027-01-01T21:20:37.897945+00:00",
       "note": "Latest published monthly observation; subject to BLS revision.",
       "period": "Nov 2026",
       "status": "ok"
@@ -5877,7 +5877,7 @@
       "status": "ok"
     },
     "bls_lau": {
-      "fetchedAt": "2026-12-31T20:56:28.834362+00:00",
+      "fetchedAt": "2027-01-01T21:20:37.897945+00:00",
       "note": "Latest published monthly observation; subject to BLS revision.",
       "period": "Nov 2026",
       "status": "ok"
@@ -5889,9 +5889,10 @@
       "status": "ok"
     },
     "census": {
-      "note": "ACS fetch failed; previous validated values retained. Check API key and dataset vintage.",
+      "fetchedAt": "2027-01-01T21:20:37.897945+00:00",
+      "note": "ACS 1-year county estimates; household income is not individual worker pay.",
       "period": "2025",
-      "status": "error"
+      "status": "ok"
     }
   },
   "trends": {
